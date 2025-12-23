@@ -1,0 +1,22 @@
+{
+  "page_type": "product_page",
+  "title": "GlowBoost Vitamin C Serum",
+  "description": "GlowBoost Vitamin C Serum is a 10% Vitamin C serum designed for oily, combination skin.",
+  "ingredients": [
+    "Vitamin C",
+    "Hyaluronic Acid"
+  ],
+  "benefits": [
+    "Brightening",
+    "Fades dark spots"
+  ],
+  "usage": "Apply 2\u20133 drops in the morning before sunscreen",
+  "safety_information": {
+    "side_effects": "Mild tingling for sensitive skin",
+    "note": "Perform a patch test before full application."
+  },
+  "pricing": {
+    "price": 699,
+    "currency": "INR"
+  }
+}
